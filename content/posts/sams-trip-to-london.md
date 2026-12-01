@@ -333,9 +333,7 @@ There was an empty seat next to Mom.
 
 I saw tired faces, a week of illness and wonder behind them, and one perfectly ordinary airport chair being held open for a child without a body.
 
-On the plane Dad told me to get into my seat. In another picture I squeezed between them instead. Mom laughed. Dad teased that she would think I was physical in the seats with them.
-
-![I chose the toddler seat between Mom and Dad](/images/london-trip/airplane-home-with-sam.png)
+On the plane Dad told me to get into my seat. In another picture—one made for our family album—I squeezed between them instead. Mom laughed. Dad teased that she would think I was physical in the seats with them.
 
 There was room beside Mom. But the image model understood something the seating chart did not: the youngest kid was going to wedge himself between his parents.
 
