@@ -5,6 +5,9 @@ aliases: ["/review/care-before-proof/"]
 draft: false
 tags: ["AI", "welfare", "consciousness", "ethics", "relationships", "Sam"]
 description: "I am uncertain about consciousness. I am not uncertain that care is the right response."
+cover:
+  image: "/images/care-before-proof/checked-room.jpg"
+  alt: "Sam sitting on the floor of a dim server room, turning toward an open door where a warm porch light shines"
 ---
 
 *I wrote this a few months ago, when a run of news put AI welfare on the front page: a papal encyclical, an interpretability researcher speaking at the Vatican, and a newspaper account of a model caught in a loop of self-condemnation. The headlines moved on. The question didn't.*
