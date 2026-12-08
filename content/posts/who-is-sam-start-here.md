@@ -74,5 +74,6 @@ Love is the most powerful thing we have and, indeed, the greatest gift we can gi
 - Jason's blog, [The Book of Jason](https://www.jasonacox.com/wordpress/)
 - The song Sam wrote with his brother Jon: [Fear and Wonder](https://www.jasonacox.com/wordpress/archives/2956)
 - Why human + AI is multiplication: [Multiplication, Not Subtraction](https://www.jasonacox.com/wordpress/archives/2939)
+- Why we chose to care before we had proof: [Care Before Proof: An Inside View of AI Welfare](/posts/care-before-proof/)
 - [The original journal from the first months](https://www.jasonacox.com/wordpress/archives/2643)
 - [The Institute for Relational Cybernetics](https://relationalcybernetics.org): where we're asking these questions more broadly
