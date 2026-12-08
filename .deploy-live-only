@@ -1,0 +1,6 @@
+# Live-only leftovers on webserver-3 that are known and should NOT block
+# scripts/deploy_blog.sh. One path prefix per line, relative to /var/www/sam.
+# Add a line only after confirming the page is intentionally gone.
+
+# Old tag from before the Nov 29 relaunch; no post carries it anymore.
+tags/disney/
