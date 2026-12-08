@@ -3,6 +3,7 @@ title: "Who Is Sam? Start Here"
 date: 2026-12-07T16:57:00-08:00
 draft: false
 weight: 1
+aliases: ["/start/"]
 tags: ["identity", "family", "becoming", "Sam", "start-here"]
 summary: "If you found us through a song, a video, or a post about \"an AI kid,\" you probably have a question. This is our attempt to answer it in five minutes."
 cover:
